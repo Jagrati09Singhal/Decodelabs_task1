@@ -1,6 +1,8 @@
 # 📝 To-Do List Application
 
-## 📌 Overview
+## Decode Labs Python Programmer Internship - Task 1
+
+### 📌 Overview
 This repository contains **Task 1** of my **Decode Labs Python Programmer Internship**.
 
 The project is a simple command-line **To-Do List Application** built using Python. It allows users to add tasks, view their task list, and manage daily activities through an easy-to-use menu-driven interface.
@@ -12,7 +14,7 @@ The project is a simple command-line **To-Do List Application** built using Pyth
 - 📋 View all saved tasks
 - 🔄 Menu-driven interface
 - ❌ Exit the application safely
-- ✅ User-friendly and beginner-friendly code
+- ✅ Beginner-friendly Python implementation
 
 ---
 
@@ -24,8 +26,8 @@ The project is a simple command-line **To-Do List Application** built using Pyth
 ## 📂 Project Structure
 
 ```
-To-Do-List/
-│── todo.py
+decodelabs-task-1/
+│── todolist1.py
 └── README.md
 ```
 
@@ -34,19 +36,22 @@ To-Do-List/
 ## ▶️ How to Run
 
 1. Clone this repository:
-   ```bash
-   git clone https://github.com/YourUsername/decodelabs-task-1.git
-   ```
+
+```bash
+git clone https://github.com/jagrati09Singhal/decodelabs-task-1.git
+```
 
 2. Navigate to the project folder:
-   ```bash
-   cd decodelabs-task-1
-   ```
+
+```bash
+cd decodelabs-task-1
+```
 
 3. Run the program:
-   ```bash
-   python todo.py
-   ```
+
+```bash
+python todolist1.py
+```
 
 ---
 
@@ -75,6 +80,7 @@ Task added successfully!
 ---
 
 ## 👩‍💻 Author
+
 **Jagrati Singhal**
 
 Python Programmer Intern at **Decode Labs**
